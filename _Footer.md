@@ -1,1 +1,1 @@
-Tgis is a footer example.
+This is a footer example.
